@@ -64,6 +64,11 @@ This module teaches how to use AI tools to accelerate logistics operations and c
 - Scenario: Build an AI-assisted load board monitoring process.
 - Output: Workflow diagram or checklist.
 
+## Included Prompt Libraries
+
+- [ChatGPT Prompt Library](chatgpt_prompts.md) — quick, conversational prompts for daily tasks.
+- [Claude Prompt Library](claude_prompts.md) — long-context, structured prompts for SOPs, roll-ups, and vetting.
+
 ## Portfolio Outputs
 
 - AI prompt library
