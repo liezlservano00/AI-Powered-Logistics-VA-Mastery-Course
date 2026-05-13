@@ -24,8 +24,10 @@ Modules:
 1. Start with `01_Client_Onboarding` to establish foundational client workflows.
 2. Move through load board, TMS, carrier, and dispatch modules to learn core logistics operations.
 3. Use the AI automation module to build efficiency and scale work.
-4. Practice with the portfolio projects to create client-ready ghost deliverables.
-5. Review advanced operations and bonus templates for senior-level readiness.
+4. Apply client communication skills (`07_Client_Communication`) to handle professional freight scenarios.
+5. Track performance using KPI dashboards and reports (`08_KPI_Tracking`).
+6. Practice with the portfolio projects to create client-ready ghost deliverables.
+7. Review advanced operations and bonus templates for senior-level readiness.
 
 ## Course Index and Templates
 
